@@ -1,0 +1,253 @@
+{
+  "ts": 1797240842753,
+  "generatedAt": "2026-12-14T09:34:02.753Z",
+  "killZoneAtGenTime": "ロンドン KZ",
+  "results": {
+    "XAUUSD": {
+      "tier": "—",
+      "dir": "WAIT",
+      "judge": "除外",
+      "note": "1Hもレンジ",
+      "rr": null,
+      "tf4": "NEUTRAL",
+      "weeklyPct": -1.8
+    },
+    "BTCUSD": {
+      "tier": "Tier1",
+      "dir": "BUY",
+      "judge": "除外",
+      "note": "SSL sweepのみ・CHoCH未確定",
+      "rr": null,
+      "tf4": "BULL",
+      "weeklyPct": -1.16
+    },
+    "USDJPY": {
+      "tier": "Tier1",
+      "dir": "SELL",
+      "judge": "除外",
+      "note": "BSL sweepのみ・CHoCH未確定",
+      "rr": null,
+      "tf4": "BEAR",
+      "weeklyPct": 0.94
+    },
+    "EURJPY": {
+      "tier": "Tier1",
+      "dir": "SELL",
+      "judge": "除外",
+      "note": "BSL sweepのみ・CHoCH未確定",
+      "rr": 3.9,
+      "tf4": "BEAR",
+      "weeklyPct": -0.05
+    },
+    "AUDJPY": {
+      "tier": "Tier1",
+      "dir": "BUY",
+      "judge": "除外",
+      "note": "SSL sweepのみ・CHoCH未確定",
+      "rr": 1.2,
+      "tf4": "BULL",
+      "weeklyPct": -0.7
+    },
+    "CHFJPY": {
+      "tier": "—",
+      "dir": "WAIT",
+      "judge": "除外",
+      "note": "4H逆行のため除外",
+      "rr": 0.5,
+      "tf4": "BULL",
+      "weeklyPct": -0.62
+    },
+    "AUDUSD": {
+      "tier": "—",
+      "dir": "WAIT",
+      "judge": "除外",
+      "note": "1Hもレンジ",
+      "rr": null,
+      "tf4": "BULL",
+      "weeklyPct": -1.62
+    },
+    "EURCHF": {
+      "tier": "—",
+      "dir": "WAIT",
+      "judge": "除外",
+      "note": "1Hもレンジ",
+      "rr": null,
+      "tf4": "BEAR",
+      "weeklyPct": 0.58
+    },
+    "GBPCHF": {
+      "tier": "—",
+      "dir": "WAIT",
+      "judge": "除外",
+      "note": "1Hもレンジ",
+      "rr": null,
+      "tf4": "BEAR",
+      "weeklyPct": 0.66
+    },
+    "EURUSD": {
+      "tier": "—",
+      "dir": "WAIT",
+      "judge": "除外",
+      "note": "1Hもレンジ",
+      "rr": null,
+      "tf4": "NEUTRAL",
+      "weeklyPct": -0.98
+    },
+    "GBPUSD": {
+      "tier": "Tier1",
+      "dir": "BUY",
+      "judge": "除外",
+      "note": "SSL sweepのみ・CHoCH未確定",
+      "rr": null,
+      "tf4": "BULL",
+      "weeklyPct": -0.91
+    },
+    "GBPJPY": {
+      "tier": "Tier2",
+      "dir": "SELL",
+      "judge": "除外",
+      "note": "BSL sweepのみ・CHoCH未確定",
+      "rr": 0.5,
+      "tf4": "NEUTRAL",
+      "weeklyPct": 0.01
+    },
+    "USDCHF": {
+      "tier": "Tier1",
+      "dir": "SELL",
+      "judge": "除外",
+      "note": "BSL sweepのみ・CHoCH未確定",
+      "rr": 10.3,
+      "tf4": "BEAR",
+      "weeklyPct": 1.58
+    }
+  },
+  "trendGreen": {
+    "XAUUSD": 1,
+    "BTCUSD": 1,
+    "USDJPY": 2,
+    "EURJPY": 0,
+    "AUDJPY": 1,
+    "CHFJPY": 2,
+    "AUDUSD": 1,
+    "EURCHF": 1,
+    "GBPCHF": 1,
+    "EURUSD": 0,
+    "GBPUSD": 1,
+    "GBPJPY": 1,
+    "USDCHF": 2
+  },
+  "top3": [
+    {
+      "pair": "USDJPY",
+      "green": 2,
+      "dir": "up"
+    },
+    {
+      "pair": "CHFJPY",
+      "green": 2,
+      "dir": "up"
+    },
+    {
+      "pair": "USDCHF",
+      "green": 2,
+      "dir": "up"
+    }
+  ],
+  "cotBiasByPair": {
+    "XAUUSD": "short",
+    "BTCUSD": "long",
+    "USDJPY": "long",
+    "EURJPY": "neutral",
+    "AUDJPY": "short",
+    "CHFJPY": "short",
+    "GBPJPY": "neutral",
+    "AUDUSD": "short",
+    "EURCHF": "long",
+    "GBPCHF": "long",
+    "EURUSD": "short",
+    "GBPUSD": "short",
+    "USDCHF": "long"
+  },
+  "cotDate": "2026-12-08T00:00:00.000",
+  "csiData": {
+    "DXY": 1.21,
+    "JXY": 0.08,
+    "EXY": -0.15,
+    "BXY": -0.08,
+    "CHFX": -0.86,
+    "AXY": -1.16,
+    "XAU": -1.8,
+    "BTC": -1.16
+  },
+  "dxyBias": "strong",
+  "todayEvents": [],
+  "lnScan": {
+    "USDJPY": {
+      "trend": "",
+      "sr": "",
+      "pattern": "",
+      "rsi": "",
+      "error": "You have run out of API credits for the current minute. 9 AP"
+    },
+    "EURJPY": {
+      "trend": "down",
+      "sr": "none",
+      "pattern": "",
+      "rsi": "58.4"
+    },
+    "AUDJPY": {
+      "trend": "down2",
+      "sr": "none",
+      "pattern": "",
+      "rsi": "50"
+    },
+    "CHFJPY": {
+      "trend": "up",
+      "sr": "strong",
+      "pattern": "",
+      "rsi": "55"
+    },
+    "AUDUSD": {
+      "trend": "down",
+      "sr": "none",
+      "pattern": "",
+      "rsi": "29"
+    },
+    "EURCHF": {
+      "trend": "up",
+      "sr": "strong",
+      "pattern": "",
+      "rsi": "50.8"
+    },
+    "GBPCHF": {
+      "trend": "up",
+      "sr": "medium",
+      "pattern": "",
+      "rsi": "40.8"
+    },
+    "EURUSD": {
+      "trend": "down",
+      "sr": "none",
+      "pattern": "",
+      "rsi": "27.7"
+    },
+    "GBPUSD": {
+      "trend": "down2",
+      "sr": "none",
+      "pattern": "",
+      "rsi": "23"
+    },
+    "GBPJPY": {
+      "trend": "up",
+      "sr": "medium",
+      "pattern": "",
+      "rsi": "50.6"
+    },
+    "USDCHF": {
+      "trend": "up2",
+      "sr": "none",
+      "pattern": "",
+      "rsi": "62.2"
+    }
+  }
+}
